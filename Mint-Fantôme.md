@@ -3,7 +3,9 @@
 終日化けて出るのが仕事のお化けメイドだが、自由時間が多く、アニメを見たりアイドルグッズを買ったりしている。
 
 ## プロフィール
-お帰りナさいまセ、ご主人様、 お嬢様! (Welcome back Master, Mistress!)
+<figure><img src="https://static.wikia.nocookie.net/virtualyoutuber/images/f/fc/MintFant%C3%B4meHalfBody.png/revision/latest?cb=20210315193351" width="256" /><figcaption>
+
+お帰りナさいまセ、ご主人様、 お嬢様! (Welcome back Master, Mistress!)</figcaption></figure>
 
 | 基本情報 |    |
 | ------- | --- |
