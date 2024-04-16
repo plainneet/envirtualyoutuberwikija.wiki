@@ -1,3 +1,5 @@
+原文: https://virtualyoutuber.fandom.com/wiki/Matara_Kan?oldid=274507
+
 **マタラ・カン** (英語: Matara Kan) は英語を話すVTuber。所属はVShojo。2023年10月15日にTwitchでデビューした。
 
 ## プロフィール
